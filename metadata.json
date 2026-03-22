@@ -1,0 +1,5 @@
+{
+  "name": "Global Economic Pulse",
+  "description": "A real-time dashboard for tracking global economic indicators including commodities, stock markets, bond yields, and inflation data.",
+  "requestFramePermissions": []
+}
